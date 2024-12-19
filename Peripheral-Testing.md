@@ -15,6 +15,7 @@
 - [ ] Motion
 - [ ] Haptics
 - [x] Speaker (amp)
-- [ ] Neopixel
+- [x] Neopixel
+- [x] Strip LEDs
 - [ ] RGB Strip
 - [x] SD Card
