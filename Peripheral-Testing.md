@@ -1,3 +1,7 @@
+## Always On
+- [x] Touch Pads
+
+## LDO2
 - [ ] Magnet
 - [x] Temp/Humidity
 - [x] Motor driver
