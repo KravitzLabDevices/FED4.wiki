@@ -1,7 +1,7 @@
 - [ ] Magnet
 - [x] Temp/Humidity
 - [x] Motor driver
-- [x] Photogate 1 (Center)
+- [ ] Photogate 1 (Center)
 - [ ] Photogate 2 (Left)
 - [ ] Photogate 3 (Right)
 - [x] Photogate 4 (Pellet)
