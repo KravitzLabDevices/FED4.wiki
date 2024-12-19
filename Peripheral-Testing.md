@@ -1,0 +1,16 @@
+- [ ] Magnet
+- [x] Temp/Humidity
+- [ ] Motor driver
+- [x] Photogate 1 (Center)
+- [ ] Photogate 2 (Left)
+- [ ] Photogate 3 (Right)
+- [x] Photogate 4 (Pellet)
+- [ ] ToF
+- [x] RTC
+- [ ] I2C #2
+- [ ] Motion
+- [ ] Haptics
+- [x] Speaker (amp)
+- [ ] Neopixel
+- [ ] RGB Strip
+- [x] SD Card
