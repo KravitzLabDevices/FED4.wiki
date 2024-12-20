@@ -13,7 +13,7 @@
 - [x] Photogate 4 (Pellet)
 - [ ] ToF
 - [x] RTC
-- [ ] Motion
+- [x] Accelerometer
 - [ ] Haptics
 - [x] Speaker (amp)
 - [x] Neopixel
