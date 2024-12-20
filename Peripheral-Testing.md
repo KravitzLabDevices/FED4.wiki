@@ -4,20 +4,20 @@
 - [x] I2C #2 (temp/humidity, see FED4_Vitals.cpp)
 
 ## LDO2
-- [ ] Magnet
+- [x] Magnet
 - [x] Temp/Humidity
 - [x] Motor driver
 - [ ] Photogate 1 (Center)
 - [ ] Photogate 2 (Left)
 - [ ] Photogate 3 (Right)
 - [x] Photogate 4 (Pellet)
-- [ ] ToF
+- [x] ToF
 - [x] RTC
-- [ ] Motion
+- [x] Motion
 - [x] Accelerometer
 - [ ] Haptics
 - [x] Speaker (amp)
 - [x] Neopixel
 - [x] Strip LEDs
-- [ ] RGB Strip
+- [x] RGB Strip
 - [x] SD Card
