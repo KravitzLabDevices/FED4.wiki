@@ -7,13 +7,15 @@
 - [x] Magnet
 - [x] Temp/Humidity
 - [x] Motor driver
-- [ ] Photogate 1 (Center)
+- [X] Photogate 1 (Center)
 - [ ] Photogate 2 (Left)
 - [ ] Photogate 3 (Right)
 - [x] Photogate 4 (Pellet)
-- [x] ToF
+- [x] ToF1
+- [x] ToF2
+- [ ] ToF3
 - [x] RTC
-- [x] Motion
+- [x] Human Presence Sensor
 - [x] Accelerometer
 - [X] Haptics
 - [x] Speaker (amp)
