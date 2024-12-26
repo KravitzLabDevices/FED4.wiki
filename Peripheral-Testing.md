@@ -15,7 +15,7 @@
 - [x] RTC
 - [x] Motion
 - [x] Accelerometer
-- [ ] Haptics
+- [X] Haptics
 - [x] Speaker (amp)
 - [x] Neopixel
 - [x] Strip LEDs
