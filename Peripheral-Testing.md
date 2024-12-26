@@ -22,6 +22,6 @@
 - [x] RGB Strip
 - [x] SD Card
 
-Optional hardware, not populated by default
+## Optional hardware, not populated by default
 - [ ] Photogate 2 (Left)
 - [ ] Photogate 3 (Right)
