@@ -8,9 +8,7 @@
 - [x] Temp/Humidity
 - [x] Motor driver
 - [X] Photogate 1 (Center)
-- [ ] Photogate 2 (Left)
-- [ ] Photogate 3 (Right)
-- [x] Photogate 4 (Pellet)
+- [ ] Photogate 4 (Pellet drop detector)
 - [x] ToF1
 - [x] ToF2
 - [ ] ToF3
@@ -23,3 +21,7 @@
 - [x] Strip LEDs
 - [x] RGB Strip
 - [x] SD Card
+
+Optional hardware, not populated by default
+- [ ] Photogate 2 (Left)
+- [ ] Photogate 3 (Right)
