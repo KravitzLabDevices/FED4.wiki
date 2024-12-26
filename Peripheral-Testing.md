@@ -4,7 +4,7 @@
 - [x] I2C #2 (temp/humidity, see FED4_Vitals.cpp)
 
 ## LDO2
-- [x] Magnet
+- [x] Magnetometer
 - [x] Temp/Humidity
 - [x] Motor driver
 - [X] Photogate 1 (Center)
@@ -17,9 +17,8 @@
 - [x] Accelerometer
 - [X] Haptics
 - [x] Speaker (amp)
-- [x] Neopixel
-- [x] Strip LEDs
-- [x] RGB Strip
+- [x] Side neopixel 
+- [x] Front neopixels
 - [x] SD Card
 
 ## Optional hardware, not populated by default
