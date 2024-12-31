@@ -2,6 +2,9 @@
 - [x] Touch Pads
 - [x] I2C #1 (battery fuel gauge, see FED4_Vitals.cpp)
 - [x] I2C #2 (temp/humidity, see FED4_Vitals.cpp)
+- [ ] Button1
+- [ ] Button2
+- [ ] Button3
 
 ## LDO2
 - [x] Magnetometer
