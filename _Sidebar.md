@@ -2,12 +2,19 @@
 
 ---
 
-## 📘 Setting up FED4
+## ⚙️ Set Up FED4
 - [Arduino Settings](https://github.com/KravitzLabDevices/FED4/wiki/Arduino-IDE-settings)  
+- [Startup](https://github.com/KravitzLabDevices/FED4/wiki/Startup)  
 
-## 📘 Development
-- [Peripheral testing](https://github.com/KravitzLabDevices/FED4/wiki/Peripheral-Testing)  
+## 🐁 Behavioral Tasks
+- [Free Feeding](https://github.com/KravitzLabDevices/FED4/wiki/Free_feeding)  
+- [FR1](https://github.com/KravitzLabDevices/FED4/wiki/FR1)  
+- [FR1 with Approach](https://github.com/KravitzLabDevices/FED4/wiki/FR1approach)  
+- [Bandit](https://github.com/KravitzLabDevices/FED4/wiki/bandit)  
+- [Progressive Ratio](https://github.com/KravitzLabDevices/FED4/wiki/PR)  
 
-## 📘 Troubleshooting
-- [Peripheral testing](https://github.com/KravitzLabDevices/FED4/wiki/Troubleshooting)  
+## 🛠️ Development
+- [Peripheral Testing](https://github.com/KravitzLabDevices/FED4/wiki/Peripheral-Testing)  
 
+## 🧯 Troubleshooting
+- [Troubleshooting Guide](https://github.com/KravitzLabDevices/FED4/wiki/Troubleshooting)  
