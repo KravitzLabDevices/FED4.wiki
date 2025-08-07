@@ -1,11 +1,13 @@
-# 🧠 [Home](https://github.com/KravitzLab/KreedLabWiki/wiki)
+# 🧠 [Home](https://github.com/KravitzLabDevices/FED4/wiki)
 
 ---
 
-## 📘 Lab Policies & General Information
+## 📘 Setting up FED4
+- [Arduino Settings](https://github.com/KravitzLabDevices/FED4/wiki/Arduino-IDE-settings)  
 
-- [Onboarding Guide](https://github.com/KravitzLab/KreedLabWiki/wiki/Welcome-and-Onboarding)  
-- [Lab Manual](https://github.com/KravitzLab/KreedLabWiki/wiki/Lab-Protocols-Manuals)  
-- [Travel Guidelines](https://github.com/KravitzLab/KreedLabWiki/wiki/Travel)  
-- [Software Setup](https://github.com/KravitzLab/KreedLabWiki/wiki/Software)  
-- [EHS Waste Pickup](https://ehsassist.wustl.edu/tutorial/waste/waste_pickup_request/index.html)  
+## 📘 Development
+- [Peripheral testing](https://github.com/KravitzLabDevices/FED4/wiki/Peripheral-Testing)  
+
+## 📘 Troubleshooting
+- [Peripheral testing](https://github.com/KravitzLabDevices/FED4/wiki/Troubleshooting)  
+
