@@ -12,6 +12,8 @@
 - [FR1 with Approach](https://github.com/KravitzLabDevices/FED4/wiki/FR1approach)  
 - [Bandit](https://github.com/KravitzLabDevices/FED4/wiki/bandit)  
 - [Progressive Ratio](https://github.com/KravitzLabDevices/FED4/wiki/PR)  
+- [Sequence training](https://github.com/KravitzLabDevices/FED4/wiki/Sequence)  
+
 
 ## 🛠️ Development
 - [Peripheral Testing](https://github.com/KravitzLabDevices/FED4/wiki/Peripheral-Testing)  
