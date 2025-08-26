@@ -15,7 +15,7 @@
 
 ## 🛠️ Development
 - [Peripheral Testing](https://github.com/KravitzLabDevices/FED4/wiki/Peripheral-Testing)  
-- [Power consumption[(https://github.com/KravitzLabDevices/FED4/wiki/PowerConsumption)
+- [Power consumption](https://github.com/KravitzLabDevices/FED4/wiki/PowerConsumption)
 
 ## 🧯 Troubleshooting
 - [Troubleshooting Guide](https://github.com/KravitzLabDevices/FED4/wiki/Troubleshooting)  
