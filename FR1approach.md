@@ -30,6 +30,5 @@ Cumulative counts of Approach and No_approach events can be plotted over time to
 
 
 Retrieval Time distributions provide additional measures of latency and motivation.  
-<img width="600" alt="91f6ec18-c6f3-4767-89d8-262f2890f6f9" src="https://github.com/user-attachments/assets/b74e1ffb-0db8-47ea-a0b4-9fcedff69d81" />
-
+<img width="600" alt="{1596B0AA-003E-49CC-A15E-7406354D6B1E}" src="https://github.com/user-attachments/assets/a3ac7c47-5ffe-492d-9f20-048bb5fffc7b" />
 
