@@ -1,5 +1,12 @@
-FED4 burns ~7mA of power during LightSleep (this is the default sleep state we use, as DeepSleep is too laggy to reboot the device every time in real world use).  Default behavior wakes the device every 7s to check the motion sensor, this can be modified. Under default conditions this averages ~10mA.    
+FED4 burns ~6-7mA of power during LightSleep (this is the default sleep state we use, as DeepSleep is too laggy to reboot the device every time in real world use).  Default behavior wakes the device every 7s to check the motion sensor, this can be modified. 
 
-With a 4400mAh battery FED4 should last **~18 days in standby**, with actual runtime dependent on the behavioral task, how often the pellet dispenser rotates, etc.
+With a 4400mAh battery FED4 should last **~30 days in standby**, with actual runtime dependent on the behavioral task, how often the pellet dispenser motor is actuated, etc.
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/a36ebaf9-b526-48e0-8832-8767b45699a3" />
 
-<img width="963" height="459" alt="{95031DE8-090A-4CC2-990E-723D1E0607AA}" src="https://github.com/user-attachments/assets/4c371abf-4346-4936-a0a9-294c4ec05715" />
+
+<br>
+<br>
+Note: If you set  fed4.sleepyLEDs = false (to keep LEDs on during lightSleep) it will burn an extra ~2-3mA. See power consumption during lightSleep with left poke LEDs on at level 10: <br>
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/e6d2a32e-b1ee-4794-a5bb-c3c7194dfbe0" /><br>
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/bb9e0a21-bda7-4878-a598-5aab99da18e1" />
