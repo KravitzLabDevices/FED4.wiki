@@ -4,7 +4,7 @@
 
 ## ⚙️ Set Up FED4
 - [Arduino Settings](https://github.com/KravitzLabDevices/FED4/wiki/Arduino-IDE-settings)  
-- [Startup](https://github.com/KravitzLabDevices/FED4/wiki/Startup)  
+- [How to use FED4](https://github.com/KravitzLabDevices/FED4/wiki/Functions)
 
 ## 🐁 Behavioral Tasks
 - [Free Feeding](https://github.com/KravitzLabDevices/FED4/wiki/Free_feeding)  
@@ -13,9 +13,6 @@
 - [Bandit](https://github.com/KravitzLabDevices/FED4/wiki/bandit)  
 - [Progressive Ratio](https://github.com/KravitzLabDevices/FED4/wiki/PR)  
 - [Sequence training](https://github.com/KravitzLabDevices/FED4/wiki/Sequence)  
-
-## Coding
-- [FED4 functions](https://github.com/KravitzLabDevices/FED4/wiki/Functions)
 
 ## 🛠️ Development
 - [Peripheral Testing](https://github.com/KravitzLabDevices/FED4/wiki/Peripheral-Testing)  
