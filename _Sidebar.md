@@ -14,6 +14,8 @@
 - [Progressive Ratio](https://github.com/KravitzLabDevices/FED4/wiki/PR)  
 - [Sequence training](https://github.com/KravitzLabDevices/FED4/wiki/Sequence)  
 
+## Coding
+- [FED4 functions](https://github.com/KravitzLabDevices/FED4/wiki/Functions)
 
 ## 🛠️ Development
 - [Peripheral Testing](https://github.com/KravitzLabDevices/FED4/wiki/Peripheral-Testing)  
