@@ -10,3 +10,10 @@ Note: If you set  fed4.sleepyLEDs = false (to keep LEDs on during lightSleep) it
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/e6d2a32e-b1ee-4794-a5bb-c3c7194dfbe0" /><br>
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/bb9e0a21-bda7-4878-a598-5aab99da18e1" />
+<p>
+<p>
+
+If you leave LDO2 on (this contains many sensors and the pellet well IR beams) it will burn ~10mA during lightSleep:
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/0e26d4ea-3737-4558-afe9-a02b3ad6b944" />
+
