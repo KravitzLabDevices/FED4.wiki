@@ -29,8 +29,8 @@ The 5-minute averaged motion data were robust to reducing sampling frequency, es
 <img width="800"  alt="image" src="https://github.com/user-attachments/assets/967b37ae-b534-411c-88e9-34a7e3ac4daa" />
 <img width="800"  alt="image" src="https://github.com/user-attachments/assets/bd1234aa-d403-4c84-ba0b-5e328cf10590" />
 
-This plot shows is the drop off in correlation with the 2s sampling rate with longer sampling times.
-<img width="1484" height="885" alt="image" src="https://github.com/user-attachments/assets/5a58ccfd-2b04-427f-8ad3-f9c17e29b5dc" />
+This plot shows is the drop off in correlation with the 2s sampling rate with longer sampling times.  
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/5a58ccfd-2b04-427f-8ad3-f9c17e29b5dc" />
 
 Based on this plot, we decided that a 10-second sampling interval with a 5-minute logging bin width preserves the important structure of the motion signal while reducing the number of times the motion sensor is queried.  This will reduce both data storage size and power drain, which is critical for multi-day activity monitoring with FED4.
 
