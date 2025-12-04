@@ -1,4 +1,4 @@
-## Whole cage activity monitoring with the STHS34PF80 human presence sensor on FED4
+## Activity monitoring with the STHS34PF80 human presence sensor on FED4
 
 FED4 has an [ST STHS34PF800](https://docs.sparkfun.com/SparkFun_Qwiic_Human_Presence_Sensor-STHS34PF80/assets/component_documentation/sths34pf80.pdf) to monitor whole-cage activity.  The STHS34PF800 is an infrared (IR) presence and motion sensor from ST Microelectronics. It detects motion in the 5–20 µm IR range, has an 80-degree field of view, and supports output data rates from 0.25 to 30 Hz. While in theory, FED4 can record and log activity data at 30Hz, FED4 is battery powered so we explored a power efficient sampling strategy that senses less frequently than that. We also plan to monitor activity in conjunction with behavioral tasks, so we don't want to dominate the ESP32 processor activity monitoring, but rather prioritize the behavioral tasks and have the STHS34PF800 sample activity at a low rate in the background.
  
@@ -10,18 +10,6 @@ We have to optimize two parameters: sampling rate (how often we query the STHS34
 We next wanted to optimize the sampling rate to sample as *infrequently* as possible (ie: query the STHS34PF800 as little as possible), while still maintaining a good representation of the average mouse activity in every 5 minute bin.  To choose a sampling rate, we recorded a "ground truth" dataset of a mouse, recorded with FED4 with a 2s sampling and logging rate. We then artificially downsampled to simulate coarser sampling intervals (4 to 30 seconds). Each decimated dataset was rebinned into 5-minute averages and compared to the full-resolution baseline.
 
 ---
-
-We evaluated:
-
-* Correlation and R² between full and decimated motion traces
-
-* How overall motion totals changed with downsampling
-
-* Whether day–night activity patterns were preserved
-
-
----
-Results
 
 The 5-minute averaged motion data were robust to reducing sampling frequency, especially up to 10s between samples. Even when sampling every 12–20 seconds, the major activity peaks and day–night structure remained evident, though with more variability. Below are the correlations between decimated datasets for 4, 10, 22, and 30s between samples.  
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/1c805ff5-1625-4e25-a83f-694801618fbb" />
