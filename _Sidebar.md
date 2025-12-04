@@ -14,6 +14,10 @@
 - [Progressive Ratio](https://github.com/KravitzLabDevices/FED4/wiki/PR)  
 - [Sequence training](https://github.com/KravitzLabDevices/FED4/wiki/Sequence)  
 
+## Activity monitor
+- [Activity monitor](https://github.com/KravitzLabDevices/FED4/wiki/Activity)  
+
+
 ## 🛠️ Development
 - [Peripheral Testing](https://github.com/KravitzLabDevices/FED4/wiki/Peripheral-Testing)  
 - [Power consumption](https://github.com/KravitzLabDevices/FED4/wiki/PowerConsumption)
