@@ -31,5 +31,13 @@ This plot shows is the drop off in correlation with the 2s sampling rate with lo
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/5a58ccfd-2b04-427f-8ad3-f9c17e29b5dc" />
 
 ---
+
 ### Conclusions
-Based on our rests, we decided that a 10-second sampling interval with a 5-minute logging bin width preserves the important structure of the motion signal while reducing the number of times the motion sensor is queried. This reduces both data storage size and power drain, which is critical for multi-day activity monitoring with FED4.
+We decided that a 10-second sampling interval with a 5-minute logging bin width preserves the important structure of the motion signal while reducing the number of times the motion sensor is queried. This reduces both data storage size and power drain, which is critical for multi-day activity monitoring with FED4.
+
+--- 
+
+### Power consumption measurements
+We used an Otti Arc to monitor power usage with a 10-second sampling interval and a 5-minute logging bin width, finding that *FED4 consumes an average of ~13mA*. The short spikes in the graph below reflect activity measurements every 10s, and the longer spike is an SD card write operation. At sleep (low baseline), FED4 averages ~11mA.  Overall this should produce a battery life of ~2 weeks for activity monitoring.  
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/976a999c-a5e9-4c44-b1e8-a0fdfeb30fac" />
