@@ -10,7 +10,7 @@ Example recording of in-cage motion with FED4 over 72 hours:
 --- 
 
 ### Sampling strategy
-While in theory, FED4 can record and log activity data at 30Hz, this will keep the ESP32 processor on at full strength, which will last ~2 days before running out of charge. To optimize run times >2 days on battery power we explored a sampling strategy that senses less frequently than that. We also want to monitor activity as the animal completes behavioral tasks on FED4, so we don't want to dominate the ESP32 processor with activity monitoring. Instead, we want to prioritize behavioral tasks and have the STHS34PF800 sample activity at a low rate in the background.
+While in theory, FED4 can record and log activity data at 30Hz, this will keep the ESP32 processor on at full strength, and the FED4 device will last ~2 days before running out of battery charge. To optimize run times on battery power, we explored a sub-sampling strategy that queries the sensor less frequently. We also plan to monitor activity as the animal completes behavioral tasks on FED4, so we don't want to dominate the ESP32 processor with activity monitoring. Instead, we want to prioritize behavioral tasks and have the STHS34PF800 sample activity at a low rate in the background.
  
 
 --- 
