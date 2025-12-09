@@ -4,7 +4,7 @@
 FED4 has an [ST STHS34PF800](https://docs.sparkfun.com/SparkFun_Qwiic_Human_Presence_Sensor-STHS34PF80/assets/component_documentation/sths34pf80.pdf) to monitor whole-cage activity.  The STHS34PF800 is an infrared (IR) presence and motion sensor from ST Microelectronics. It detects motion in the 5–20 µm IR range, has an 80-degree field of view, and supports output data rates from 0.25 to 30 Hz. The sensor cannot see through plastic, so it will not be influenced by activity in neighboring cages, or humans moving around in the room with the cages.  In validation tests of the sensor, it requires mouse locomotion >~2cm/s to trigger, so it is a measure of locomotion, and not fine in-place movements.  
 
 Example recording of in-cage motion with FED4 over 72 hours:
-<img width="1196" height="284" alt="image" src="https://github.com/user-attachments/assets/c42c1cbf-9be2-40cc-8161-236434ab2ab2" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/c42c1cbf-9be2-40cc-8161-236434ab2ab2" />
 
 
 --- 
