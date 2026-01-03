@@ -46,5 +46,5 @@
 
 
 
-
-<img width="600"alt="image" src="https://github.com/user-attachments/assets/5fb0511a-322b-4edf-b31b-0155b73b3eff" />
+### Board settings
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/5fb0511a-322b-4edf-b31b-0155b73b3eff" />
