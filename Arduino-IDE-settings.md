@@ -44,6 +44,9 @@
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/1a8aa80a-0277-4a20-b1d0-14a3b8e4d502" />
 
+### When it is done, the Output window will show this:
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/f5898652-b870-45d5-a971-e0898621e8da" />
 
 
 ### Board settings
