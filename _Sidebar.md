@@ -3,7 +3,9 @@
 ---
 
 ## ⚙️ Set Up FED4
-- [Arduino Settings](https://github.com/KravitzLabDevices/FED4/wiki/Arduino-IDE-settings)  
+- [Flashing with the Arduino IDE](https://github.com/KravitzLabDevices/FED4/wiki/Arduino-IDE-settings) 
+
+## ⚙️ Using FED4 
 - [How to use FED4](https://github.com/KravitzLabDevices/FED4/wiki/Functions)
 
 ## 🐁 Behavioral Tasks
