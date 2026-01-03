@@ -1,8 +1,13 @@
 # 🧠 [Home](https://github.com/KravitzLabDevices/FED4/wiki)
 
 ---
+## 🛠 Assembling FED4
+- [3D printing](https://github.com/KravitzLabDevices/FED4/wiki/3DPrints) 
+- [Laser Cutting](https://github.com/KravitzLabDevices/FED4/wiki/LaserCutting) 
+- [Assembly](https://github.com/KravitzLabDevices/FED4/wiki/Assembly) 
 
-## ⚙️ Set Up FED4
+
+## 💻 Set Up FED4
 - [Flashing with the Arduino IDE](https://github.com/KravitzLabDevices/FED4/wiki/Arduino-IDE-settings) 
 
 ## ⚙️ Using FED4 
@@ -25,4 +30,4 @@
 - [Power consumption](https://github.com/KravitzLabDevices/FED4/wiki/PowerConsumption)
 
 ## 🧯 Troubleshooting
-- [Troubleshooting Guide](https://github.com/KravitzLabDevices/FED4/wiki/Troubleshooting)  
+- [Troubleshooting](https://github.com/KravitzLabDevices/FED4/wiki/Troubleshooting)  
