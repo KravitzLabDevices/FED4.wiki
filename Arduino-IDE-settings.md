@@ -16,7 +16,7 @@
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/0db422ec-3772-415d-9872-d2f86d39cc09" />
 
 
-### Click Tools > Manage libraries and search for "FED4".  Install it and all dependent libraries.
+### Click Tools > Manage libraries and search for "fed4".  Install it with all dependent libraries.
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/0cc4d205-6f2c-4dc5-b0ec-bb180b946c3b" />
 
