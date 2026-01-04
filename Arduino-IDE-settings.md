@@ -16,9 +16,9 @@
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/0db422ec-3772-415d-9872-d2f86d39cc09" />
 
 
-### Download the [FED4 library](https://github.com/KravitzLabDevices/FED4/archive/refs/heads/main.zip) and extract it to your Arduino/libraries folder:
+### Click Tools > Manage libraries and search for "FED4".  Install it and all dependent libraries.
 
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/617aefd4-6aa3-4481-8bd3-8b2cfc532a2d" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/0cc4d205-6f2c-4dc5-b0ec-bb180b946c3b" />
 
 ---
 
