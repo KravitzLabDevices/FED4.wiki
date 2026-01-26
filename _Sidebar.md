@@ -12,8 +12,11 @@
 - [Audio](https://github.com/KravitzLabDevices/FED4/wiki/Audio)
 - [LEDS](https://github.com/KravitzLabDevices/FED4/wiki/LEDs)
 - [Haptic](https://github.com/KravitzLabDevices/FED4/wiki/Haptic)
+- [Pellet Proximity Sensor](https://github.com/KravitzLabDevices/FED4/wiki/Prox)
 - [Activity monitor](https://github.com/KravitzLabDevices/FED4/wiki/Activity)  
 - [Temp/Light/Humidity monitors](https://github.com/KravitzLabDevices/FED4/wiki/Environmental)  
+- [Accelerometer](https://github.com/KravitzLabDevices/FED4/wiki/Accelerometer)
+- [Magnet](https://github.com/KravitzLabDevices/FED4/wiki/Magnet)
 
 ## ⚙️ Using FED4 
 - [Functions](https://github.com/KravitzLabDevices/FED4/wiki/Functions)
