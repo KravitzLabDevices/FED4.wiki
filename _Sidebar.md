@@ -11,7 +11,7 @@
 - [Flashing with the Arduino IDE](https://github.com/KravitzLabDevices/FED4/wiki/Arduino-IDE-settings) 
 
 ## ⚙️ Using FED4 
-- [How to use FED4](https://github.com/KravitzLabDevices/FED4/wiki/Functions)
+- [User Guide](https://github.com/KravitzLabDevices/FED4/wiki/Functions)
 
 ## 🐁 Behavioral Tasks
 - [Free Feeding](https://github.com/KravitzLabDevices/FED4/wiki/Free_feeding)  
