@@ -21,6 +21,7 @@
 - [Temp/Light/Humidity sensors](https://github.com/KravitzLabDevices/FED4/wiki/Environmental)  
 - [Accelerometer](https://github.com/KravitzLabDevices/FED4/wiki/Accelerometer)
 - [Magnet sensor](https://github.com/KravitzLabDevices/FED4/wiki/Magnet)
+- [Power consumption](https://github.com/KravitzLabDevices/FED4/wiki/PowerConsumption)
 
 ## ⚙️ Using FED4 
 - [Functions](https://github.com/KravitzLabDevices/FED4/wiki/Functions)
@@ -32,11 +33,6 @@
 - [Bandit](https://github.com/KravitzLabDevices/FED4/wiki/bandit)  
 - [Progressive Ratio](https://github.com/KravitzLabDevices/FED4/wiki/PR)  
 - [Sequence training](https://github.com/KravitzLabDevices/FED4/wiki/Sequence)  
-
-
-## 🛠️ Development
-- [Peripheral Testing](https://github.com/KravitzLabDevices/FED4/wiki/Peripheral-Testing)  
-- [Power consumption](https://github.com/KravitzLabDevices/FED4/wiki/PowerConsumption)
 
 ## 🧯 Troubleshooting
 - [Troubleshooting](https://github.com/KravitzLabDevices/FED4/wiki/Troubleshooting)  
