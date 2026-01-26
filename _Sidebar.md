@@ -8,7 +8,9 @@
 - [Flashing FED4 with the Arduino IDE](https://github.com/KravitzLabDevices/FED4/wiki/Arduino-IDE-settings) 
 
 ## FED4 Features
-- [Pokes](https://github.com/KravitzLabDevices/FED4/wiki/Pokes)
+- [Nose-Pokes](https://github.com/KravitzLabDevices/FED4/wiki/Pokes)
+- [Buttons and screen](https://github.com/KravitzLabDevices/FED4/wiki/Screen)
+- [Pellet dispensing](https://github.com/KravitzLabDevices/FED4/wiki/Dispenser)
 - [Audio](https://github.com/KravitzLabDevices/FED4/wiki/Audio)
 - [LEDS](https://github.com/KravitzLabDevices/FED4/wiki/LEDs)
 - [Haptic](https://github.com/KravitzLabDevices/FED4/wiki/Haptic)
@@ -17,7 +19,6 @@
 - [Temp/Light/Humidity monitors](https://github.com/KravitzLabDevices/FED4/wiki/Environmental)  
 - [Accelerometer](https://github.com/KravitzLabDevices/FED4/wiki/Accelerometer)
 - [Magnet sensor](https://github.com/KravitzLabDevices/FED4/wiki/Magnet)
-- [Buttons and screen](https://github.com/KravitzLabDevices/FED4/wiki/Screen)
 
 ## ⚙️ Using FED4 
 - [Functions](https://github.com/KravitzLabDevices/FED4/wiki/Functions)
