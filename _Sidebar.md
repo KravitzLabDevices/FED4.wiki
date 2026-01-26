@@ -12,6 +12,7 @@
 - [Buttons and screen](https://github.com/KravitzLabDevices/FED4/wiki/Screen)
 - [Wireless connectivity](https://github.com/KravitzLabDevices/FED4/wiki/Wireless)
 - [Pellet dispensing](https://github.com/KravitzLabDevices/FED4/wiki/Dispenser)
+- [Real time clock](https://github.com/KravitzLabDevices/FED4/wiki/Time)
 - [Audio](https://github.com/KravitzLabDevices/FED4/wiki/Audio)
 - [LEDS](https://github.com/KravitzLabDevices/FED4/wiki/LEDs)
 - [Haptic](https://github.com/KravitzLabDevices/FED4/wiki/Haptic)
