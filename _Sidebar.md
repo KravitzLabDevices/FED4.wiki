@@ -1,7 +1,6 @@
 # 🧠 [Home](https://github.com/KravitzLabDevices/FED4/wiki)
 
-## 🛠 Comparing FED3 to FED4
-- [3D printing](https://github.com/KravitzLabDevices/FED4/wiki/Comparison) 
+## [Comparing FED3 to FED4](https://github.com/KravitzLabDevices/FED4/wiki/Comparison) 
 
 ---
 ## 🛠 Assembling FED4
