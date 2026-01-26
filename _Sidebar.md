@@ -16,7 +16,8 @@
 - [Activity monitor](https://github.com/KravitzLabDevices/FED4/wiki/Activity)  
 - [Temp/Light/Humidity monitors](https://github.com/KravitzLabDevices/FED4/wiki/Environmental)  
 - [Accelerometer](https://github.com/KravitzLabDevices/FED4/wiki/Accelerometer)
-- [Magnet](https://github.com/KravitzLabDevices/FED4/wiki/Magnet)
+- [Magnet sensor](https://github.com/KravitzLabDevices/FED4/wiki/Magnet)
+- [Buttons and screen](https://github.com/KravitzLabDevices/FED4/wiki/Screen)
 
 ## ⚙️ Using FED4 
 - [Functions](https://github.com/KravitzLabDevices/FED4/wiki/Functions)
