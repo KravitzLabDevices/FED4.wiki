@@ -10,6 +10,7 @@
 ## FED4 Features
 - [Nose-Pokes](https://github.com/KravitzLabDevices/FED4/wiki/Pokes)
 - [Buttons and screen](https://github.com/KravitzLabDevices/FED4/wiki/Screen)
+- [Wireless connectivity](https://github.com/KravitzLabDevices/FED4/wiki/Wireless)
 - [Pellet dispensing](https://github.com/KravitzLabDevices/FED4/wiki/Dispenser)
 - [Audio](https://github.com/KravitzLabDevices/FED4/wiki/Audio)
 - [LEDS](https://github.com/KravitzLabDevices/FED4/wiki/LEDs)
