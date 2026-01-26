@@ -34,5 +34,5 @@ Example Temp/Humidity data logged in a mouse cage over 10 days:
 - **Arduino library:** [Adafruit VEML7700](https://github.com/adafruit/Adafruit_VEML7700)  
 - **Adafruit breakout & guide:** [Adafruit VEML7700](https://learn.adafruit.com/adafruit-veml7700)
 
-Example light readings in a mouse cage over 10 days:
+Example light readings in a mouse cage over 10 days in a facility with a 12/12 light/dark cycle:
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/5837c359-087e-4aa7-a59f-fe950e329015" />
