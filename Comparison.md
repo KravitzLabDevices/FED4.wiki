@@ -4,7 +4,7 @@ This page summarizes high‑level differences using the **FED4 README** and the 
 
 | Category | FED4 | FED3 |
 |---|---|---|
-| **Nose‑pokes** | Three (Left, Center, Right) | Two (Left, Right) |
+| **Nose‑pokes** | Three cap-touch (Left, Center, Right) | Two beam-break (Left, Right) |
 | **Pellet dispenser** | Improved "cement mixer" dispenser mechanism | Legacy FED3 dispenser mechanism |
 | **Pellet monitoring** | Beam-bream and ToF sensor for mouse presence | Beam-break |
 | **Environmental monitoring** | Temp, Humidity, Light, Barometric, VOCs | None|
