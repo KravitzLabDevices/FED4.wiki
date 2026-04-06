@@ -1,5 +1,3 @@
-# FED4 vs FED3 
-
 | | FED4 | FED3 |
 |---|---|---|
 | **Nose‑pokes** | Three cap-touch (Left, Center, Right) | Two beam-break (Left, Right) |
