@@ -24,12 +24,19 @@ This page summarizes high‑level differences using the **FED4 README** and the 
 | **Processor** | ESP32-S3| SAMD21 M0  |
 
 ## Specific chipsets used in FED4
-
-
-
-
-## Sources
-
-- FED4 README: https://github.com/KravitzLabDevices/FED4  
-- FED3 specifications (wiki): https://github.com/KravitzLabDevices/FED3/wiki/FED3-Specifications  
-- FED3 library: https://github.com/KravitzLabDevices/FED3_library  
+| Subsystem | Chip / module | Notes |
+|---|---|---|
+| Main platform | **ESP32‑S3** ||
+| Power / battery | **MAX17048** | LiPo fuel gauge / battery monitor |
+| Timekeeping | **DS3231** | Precision Real-time clock (RTC) |
+| Environmental sensing | **BME680** | Temperature / humidity / pressure / gas |
+| Environmental sensing | **VEML7700** | Ambient light |
+| Motion | **STHS34PF80** | IR Motion and presence sensor |
+| Proximity to pellet | **VL53L1X** | Time-of-flight (ToF) distance / proximity |
+| Inertial | **LIS3DH** | 3-axis accelerometer |
+| Magnetic | **MLX90393** | 3-axis magnetometer  |
+| Audio | **MAX98357A** | I2S audio amplifier |
+| LEDs | **NeoPixel / WS2812-family** | RGB LEDs (front strip + status pixel) |
+| I/O expansion | **MCP23X17** (MCP23017 family) | GPIO expander |
+| Display | **Sharp Memory Display** | 144×168, SPI, 1-bit monochrome |
+| Optional wireless | **WIFI and BLE** | |
