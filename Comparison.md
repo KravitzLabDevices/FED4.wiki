@@ -1,6 +1,4 @@
-# FED4 vs FED3 (Quick Comparison)
-
-This page summarizes high‑level differences using the **FED4 README** and the **FED3 specifications/wiki**. Where FED4 specs are not published, the table notes “not listed.”
+# FED4 vs FED3 
 
 | Category | FED4 | FED3 |
 |---|---|---|
