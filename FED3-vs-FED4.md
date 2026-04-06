@@ -9,7 +9,7 @@
 | **Other sensors** | None| Magnetic fields, accelerometer |
 | **Wireless connectivity** | None | WIFI and BLE onboard, requires cloud service |
 | **Audio** | Simple beeper | 16 bit audio, 1W speaker |
-| **Haptic vibration** | No | Yes |
+| **Haptic vibration** | None | Haptic motor |
 | **Screen** | Sharp Memory Display 144×168, side-mounted | Sharp Memory Display 144×168, back mounted |
 | **User buttons** | None | Three |
 | **Input/Output lines** | One | Three |
