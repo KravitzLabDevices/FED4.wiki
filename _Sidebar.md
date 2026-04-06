@@ -1,6 +1,6 @@
 # 🧠 [Home](https://github.com/KravitzLabDevices/FED4/wiki)
 
-- [Comparing FED3 to FED4](https://github.com/KravitzLabDevices/FED4/wiki/Comparison) 
+- [Comparing FED3 to FED4](https://github.com/KravitzLabDevices/FED4/wiki/FED3-vs-FED4) 
 
 ---
 ## 🛠 Assembling FED4
