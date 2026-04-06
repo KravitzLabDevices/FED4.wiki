@@ -20,7 +20,7 @@ This page summarizes high‑level differences using the **FED4 README** and the 
 | **Logging resolution** | Milli-seconds | Seconds |
 | **Battery** | 3.7 V 4400 mAh provides ~1 week of normal use | 3.7 V 4400 mAh provides ~1 week of normal use |
 | **Pellets** | 20 mg precision pellets (TestDiet, Bio‑Serv, etc.) | 20 mg precision pellets (TestDiet, Bio‑Serv, etc.) 
-| **Dimensions** | | 135×85×86 mm (FED3 wiki) |
+| **Dimensions** | 125W × 100D × 110H (mm)  | 135W × 85D × 86H (mm) |
 | **Processor** | ESP32-S3| SAMD21 M0  |
 
 ## Specific chipsets used in FED4
