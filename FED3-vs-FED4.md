@@ -1,5 +1,6 @@
 | | FED3 | FED4 |
 |---|---|---|
+| **Processor** | SAMD21 M0  | ESP32-S3|
 | **Nose-pokes** | Two IR beam-break (Left, Right) | Three touch sensing (Left, Center, Right) |
 | **Pellet dispenser** | Legacy mechanism | Improved "cement mixer" mechanism |
 | **Pellet monitoring** | Beam-break | Beam-bream |
@@ -17,7 +18,7 @@
 | **Battery** | 3.7V 4400 mAh provides ~1 week of normal use | 3.7V 4400 mAh provides ~1 week of normal use |
 | **Pellets** | 20 mg precision pellets (TestDiet, Bio-Serv, etc.) | 20 mg precision pellets (TestDiet, Bio-Serv, etc.) 
 | **Dimensions** | 135W × 85D × 86H (mm)  | 125W × 100D × 110H (mm) |
-| **Processor** | SAMD21 M0  | ESP32-S3|
+| **Expansion ports** | 1 I2C inside | 2 I2C inside, one 3V switchable line|
 ---
 
 ## Chipsets used in FED4
