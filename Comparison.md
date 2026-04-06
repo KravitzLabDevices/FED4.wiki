@@ -1,6 +1,6 @@
 # FED4 vs FED3 
 
-| Category | FED4 | FED3 |
+| | FED4 | FED3 |
 |---|---|---|
 | **Nose‑pokes** | Three cap-touch (Left, Center, Right) | Two beam-break (Left, Right) |
 | **Pellet dispenser** | Improved "cement mixer" dispenser mechanism | Legacy FED3 dispenser mechanism |
