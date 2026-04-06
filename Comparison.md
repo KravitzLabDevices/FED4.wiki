@@ -2,8 +2,6 @@
 
 This page summarizes high‑level differences using the **FED4 README** and the **FED3 specifications/wiki**. Where FED4 specs are not published, the table notes “not listed.”
 
-## At a glance
-
 | Category | FED4 | FED3 |
 |---|---|---|
 | **Nose‑pokes** | Three (Left, Center, Right) | Two (Left, Right) |
@@ -23,6 +21,8 @@ This page summarizes high‑level differences using the **FED4 README** and the 
 | **Dimensions** | 125W × 100D × 110H (mm)  | 135W × 85D × 86H (mm) |
 | **Processor** | ESP32-S3| SAMD21 M0  |
 
+---
+
 ## Specific chipsets used in FED4
 | Subsystem | Chip / module | Notes |
 |---|---|---|
@@ -39,4 +39,4 @@ This page summarizes high‑level differences using the **FED4 README** and the 
 | LEDs | **NeoPixel / WS2812-family** | RGB LEDs (front strip + status pixel) |
 | I/O expansion | **MCP23X17** (MCP23017 family) | GPIO expander |
 | Display | **Sharp Memory Display** | 144×168, SPI, 1-bit monochrome |
-| Optional wireless | **WIFI and BLE** | |
+| Wireless | ESP32-S3 | **WIFI and BLE** | 
