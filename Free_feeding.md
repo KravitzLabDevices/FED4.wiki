@@ -2,7 +2,7 @@
 
 ## Overview
 
-The Free Feeding program configures FED4 to automatically dispense pellets on a timed interval, without requiring any nose pokes. This mode allows animals to consume food freely, while FED4 logs pellet removal timestamps. 
+The Free Feeding program configures FED4 to automatically dispense pellets on a timed interval, without requiring any nose pokes. This mode allows animals to consume food freely, while FED4 logs pellet removal timestamps. Fun fact: This was the ONLY task [the original FED](https://pmc.ncbi.nlm.nih.gov/articles/PMC4884551/) ran!
 
 ## Theory
 Unlike operant schedules such as FR1 or PR, Free Feeding removes the response–reinforcement contingency. Pellets are delivered independent of animal behavior, allowing researchers to measure natural intake without effort requirements. 
@@ -45,3 +45,6 @@ void loop() {
 }
 
 ```
+
+
+[Example data from the Free feeding task on FED4 is here](https://github.com/KravitzLabDevices/FED4/tree/main/extras/example_data/Free_feeding)
