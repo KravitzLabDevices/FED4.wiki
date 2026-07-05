@@ -7,16 +7,8 @@ In addition to the total intake, the pattern of pellets removed can be used to d
 
 <br>
 
-## Task Code
+## Task loop
 ```
-#include <FED4.h>               // include the FED4 library
-
-FED4 fed4;                      // start FED4 object
-
-void setup() {
-  fed4.begin();                 // initialize FED4 hardware
-}
-
 void loop() {
   fed4.run();                   // run this once per loop
   fed4.feed();                  // feed one pellet
