@@ -39,8 +39,8 @@ void loop() {
 ## Analysis notebook
 [This notebook](https://colab.research.google.com/drive/1EtOZjx5GHJh3z3Qpf9MkGAATXEjThKoW?usp=sharing) provides an analysis workflow for this task.
 
-<img width="680" alt="image" src="https://github.com/user-attachments/assets/52d8d9e2-122f-4f02-8b31-d98c0ac0e842" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/52d8d9e2-122f-4f02-8b31-d98c0ac0e842" />
 
 <p>
 
-<img width="680" alt="image" src="https://github.com/user-attachments/assets/27f8fc36-0440-4c83-8b17-8ead9605f866" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/27f8fc36-0440-4c83-8b17-8ead9605f866" />
