@@ -1,7 +1,4 @@
 # Free Feeding
-
-## Overview
-
 The Free Feeding program configures FED4 to automatically dispense pellets on a timed interval without requiring any nose pokes. This allows animals to consume food freely, while FED4 logs pellet removal timestamps. Fun fact: This was the ONLY task [the original FED](https://pmc.ncbi.nlm.nih.gov/articles/PMC4884551/) ran!
 
 ## What can this task measure?
@@ -9,6 +6,7 @@ The total number of pellets taken can be converted to calories to estimate the t
 
 In addition to the total intake, the pattern of pellets removed can be used to determine day/night feeding, circadian feeding, and meal size, meal duration, and rate of eating within meals.
 
+<br>
 
 ## Task Code
 ```
@@ -28,22 +26,29 @@ void loop() {
 
 ```
 
-<p>
-<p>
+<br>
 
 ## Example Data
 [Example data from the Free feeding task on FED4 is here](https://github.com/KravitzLabDevices/FED4/tree/main/extras/example_data/Free_feeding)
 
-<p><p>
+<br>
 
 ## Analysis notebook
 [This notebook](https://colab.research.google.com/drive/1EtOZjx5GHJh3z3Qpf9MkGAATXEjThKoW?usp=sharing) provides an analysis workflow for this task.
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/52d8d9e2-122f-4f02-8b31-d98c0ac0e842" />
 
-<p>
+<br>
+<br>
 
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/27f8fc36-0440-4c83-8b17-8ead9605f866" />
-
-<p>
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/505423a3-d607-4269-b5e0-5f1655ec5ece" />
+
+<br>
+<br>
+
+<img width="475" alt="image" src="https://github.com/user-attachments/assets/596ce90a-e8f4-45e7-8980-70179b97fe81" />
+
+
+<br>
+<br>
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/fed5700b-9494-4b9c-a126-11f48d72fb10" />
