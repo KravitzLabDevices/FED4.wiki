@@ -19,12 +19,13 @@ void loop() {
 
 <br>
 
-## [Download Example Data](https://github.com/KravitzLabDevices/FED4/tree/main/extras/example_data/Free_feeding)
+## [Click here to download example FED4 data on this task](https://github.com/KravitzLabDevices/FED4/tree/main/extras/example_data/Free_feeding)
 
 <br>
 
-## [Sample Analysis notebook](https://colab.research.google.com/drive/1EtOZjx5GHJh3z3Qpf9MkGAATXEjThKoW?usp=sharing) 
-
+## [Click here for an analysis notebook for this task](https://colab.research.google.com/drive/1EtOZjx5GHJh3z3Qpf9MkGAATXEjThKoW?usp=sharing) 
+<br>
+<br>
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/52d8d9e2-122f-4f02-8b31-d98c0ac0e842" />
 
 <br>
