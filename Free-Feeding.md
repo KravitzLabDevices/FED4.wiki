@@ -15,7 +15,6 @@ FED4 fed4;                      // start FED4 object
 
 void setup() {
   fed4.begin();                 // initialize FED4 hardware
-  fed4.useMotionSensor = false;
 }
 
 void loop() {
