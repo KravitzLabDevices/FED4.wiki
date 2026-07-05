@@ -2,49 +2,45 @@
 
 ## Overview
 
-The Free Feeding program configures FED4 to automatically dispense pellets on a timed interval, without requiring any nose pokes. This mode allows animals to consume food freely, while FED4 logs pellet removal timestamps. Fun fact: This was the ONLY task [the original FED](https://pmc.ncbi.nlm.nih.gov/articles/PMC4884551/) ran!
+The Free Feeding program configures FED4 to automatically dispense pellets on a timed interval without requiring any nose pokes. This allows animals to consume food freely, while FED4 logs pellet removal timestamps. Fun fact: This was the ONLY task [the original FED](https://pmc.ncbi.nlm.nih.gov/articles/PMC4884551/) ran!
 
-## Theory
-Unlike operant schedules such as FR1 or PR, Free Feeding removes the response–reinforcement contingency. Pellets are delivered independent of animal behavior, allowing researchers to measure natural intake without effort requirements. 
+## What can this task measure?
+The total number of pellets taken can be converted to calories to estimate the total amount eaten each day. However, keep in mind that animals don't necessarily eat every pellet they take. They can drop the pellets on the floor, resulting in left over pellets at the end of the session.  This should be taken into account when estimating total food consumption. See [Barrett et al](https://pubmed.ncbi.nlm.nih.gov/40541188/) to learn more about this behavior.
 
-## Considerations
-- **Automatic delivery**: Pellets are dispensed at fixed intervals (5 seconds by default).  
-- **No operant requirement**: Animals do not need to poke; pellets are freely available.  
-- **Logging**: Timestamps of pellet removal are recorded on the SD card. 
-- **Hoarding**: Animals don't always immediately eat the pellets, some show hoarding behavior, take this into account when measuring food intake. Please see [Barrett et al](https://pubmed.ncbi.nlm.nih.gov/40541188/) to learn more about this.
+In addition to the total intake, the pattern of pellets removed can be used to determine day/night feeding, circadian feeding, and meal size, meal duration, and rate of eating within meals.
 
 
-## Code
-```cpp
-/*
-  Feeding experimentation device 3 (FED3)
-  Free Feeding mode
+## Task Code
+```
+#include <FED4.h>               // include the FED4 library
 
-  alexxai@wustl.edu
-  December, 2020
-
-  This project is released under the terms of the Creative Commons - Attribution - ShareAlike 3.0 license:
-  human readable: https://creativecommons.org/licenses/by-sa/3.0/
-  legal wording: https://creativecommons.org/licenses/by-sa/3.0/legalcode
-  Copyright (c) 2020 Lex Kravitz
-*/
-
-#include <FED3.h>                                       //Include the FED3 library 
-String sketch = "FreeFeed";                             //Unique identifier text for each sketch (this will show up on the screen and in log file)
-FED3 fed3 (sketch);                                     //Start the FED3 object
+FED4 fed4;                      // start FED4 object
 
 void setup() {
-  fed3.begin();                                         //Setup the FED3 hardware
-  fed3.DisplayPokes = false;                            //Customize the DisplayPokes option to 'false' to not display the poke indicators
+  fed4.begin();                 // initialize FED4 hardware
+  fed4.useMotionSensor = false;
 }
 
 void loop() {
-  fed3.run();                                           //Call fed.run at least once per loop
-  fed3.Feed();                                          //Drop pellet
-  fed3.Timeout(5);                                      //5s timeout
+  fed4.run();                   // run this once per loop
+  fed4.feed();                  // feed one pellet
 }
 
 ```
 
+<p>
+<p>
+
 ## Example Data
 [Example data from the Free feeding task on FED4 is here](https://github.com/KravitzLabDevices/FED4/tree/main/extras/example_data/Free_feeding)
+
+<p><p>
+
+## Analysis notebook
+[This notebook](https://colab.research.google.com/drive/1EtOZjx5GHJh3z3Qpf9MkGAATXEjThKoW?usp=sharing) provides an analysis workflow for this task.
+
+<img width="680" alt="image" src="https://github.com/user-attachments/assets/52d8d9e2-122f-4f02-8b31-d98c0ac0e842" />
+
+<p>
+
+<img width="680" alt="image" src="https://github.com/user-attachments/assets/27f8fc36-0440-4c83-8b17-8ead9605f866" />
