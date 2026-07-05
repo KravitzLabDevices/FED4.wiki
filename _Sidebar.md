@@ -29,7 +29,7 @@
 - [Functions](https://github.com/KravitzLabDevices/FED4/wiki/Functions)
 
 ## 🐁 Behavioral Tasks
-- [Free Feeding](https://github.com/KravitzLabDevices/FED4/wiki/Free_feeding)  
+- [Free Feeding](https://github.com/KravitzLabDevices/FED4/wiki/Free-Feeding)  
 - [FR1](https://github.com/KravitzLabDevices/FED4/wiki/FR1)  
 - [FR1 with Approach](https://github.com/KravitzLabDevices/FED4/wiki/FR1approach)  
 - [Bandit](https://github.com/KravitzLabDevices/FED4/wiki/bandit)  
