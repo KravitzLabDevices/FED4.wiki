@@ -1,4 +1,3 @@
-# Free Feeding
 The Free Feeding program configures FED4 to automatically dispense pellets on a timed interval without requiring any nose pokes. This allows animals to consume food freely, while FED4 logs pellet removal timestamps. Fun fact: This was the ONLY task [the original FED](https://pmc.ncbi.nlm.nih.gov/articles/PMC4884551/) ran!
 
 ## What can this task measure?
