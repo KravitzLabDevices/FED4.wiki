@@ -11,7 +11,7 @@
 | **Wireless connectivity** | None | WIFI and BLE onboard, requires cloud service |
 | **Audio** | Simple beeper | 16 bit audio, 1W speaker |
 | **Haptic vibration** | None | Haptic motor |
-| **Screen** | Sharp Memory Display 144×168, side-mounted | Sharp Memory Display 144×168, back mounted |
+| **Screen** | Sharp Memory Display 144×168, side-mounted | Kyocera display 400x240, 2x size, back mounted |
 | **User buttons** | None | Three |
 | **Input/Output lines** | One | Three |
 | **Logging resolution** | Seconds | Milli-seconds |
