@@ -36,5 +36,5 @@
 | Audio | **MAX98357A** | I2S audio amplifier |
 | LEDs | **NeoPixel / WS2812-family** | RGB LEDs (front strip + status pixel) |
 | I/O expansion | **MCP23X17** (MCP23017 family) | GPIO expander |
-| Display | **Sharp Memory Display** | 144×168, SPI, 1-bit monochrome |
+| Display | **Kyocera Memory Display** | 400x240, SPI, 1-bit monochrome |
 | Wireless | **ESP32-S3** | WIFI and BLE | 
